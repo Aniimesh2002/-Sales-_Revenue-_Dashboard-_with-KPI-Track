@@ -23,7 +23,7 @@ An executive-ready Microsoft Excel analytics solution built to transform raw sal
 ## 🖼️ Visual Walkthrough
 
 ### 1. Executive Revenue Dashboard
-![Executive Revenue Dashboard](dashboard_preview.png)
+![Revenue Dashboard](DASHBOARD)
 
 ### 2. Data Auditing & Duplicate Removal
 ![Data Auditing](data_cleaning.png)
