@@ -29,7 +29,7 @@ An executive-ready Microsoft Excel analytics solution built to transform raw sal
 ![Data cleaning](DUPLICATES_VALUE_REMOVED)
 
 ### 3. Standardized Dataset & Financial Modeling
-![Clean Dataset](CLEANDATA)
+![Clean Dataset](CLEAN _DATA)
 
 *(Tip: Upload your dashboard screenshots to the repo using the filenames above to render them automatically.)*
 
