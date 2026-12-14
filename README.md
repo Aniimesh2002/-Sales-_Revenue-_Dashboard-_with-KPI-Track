@@ -26,7 +26,7 @@ An executive-ready Microsoft Excel analytics solution built to transform raw sal
 ![Revenue Dashboard](DASHBOARD)
 
 ### 2. Data Auditing & Duplicate Removal
-![Data Auditing](data_cleaning.png)
+![Data cleaning](DUPLICATES_VALUE_REMOVED)
 
 ### 3. Standardized Dataset & Financial Modeling
 ![Clean Dataset](clean_data.png)
