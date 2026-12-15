@@ -28,10 +28,6 @@ An executive-ready Microsoft Excel analytics solution built to transform raw sal
 ### 2. Data Auditing & Duplicate Removal
 ![Data cleaning](DUPLICATES_VALUE_REMOVED)
 
-### 3. Standardized Dataset & Financial Modeling
-![CleanDataset](CLEAN_DATA)
-
-*(Tip: Upload your dashboard screenshots to the repo using the filenames above to render them automatically.)*
 
 ---
 
